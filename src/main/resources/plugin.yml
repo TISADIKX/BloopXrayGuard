@@ -1,0 +1,12 @@
+name: BloopXrayGuard
+version: 3.0.0
+main: com.bloopmc.xrayguard.XrayGuardPlugin
+api-version: "1.21"
+commands:
+  xraycheck:
+    description: Run xKiro AI X-Ray analysis on a player
+    usage: /xraycheck <player>
+    permission: xrayguard.staff
+permissions:
+  xrayguard.staff: { default: op }
+  xrayguard.exempt: { default: false }
