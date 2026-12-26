@@ -1,0 +1,18 @@
+xkiro:
+  base-url: "https://api.xkiro.com/v1/chat/completions"
+  api-key: "YOUR_XKIRO_FREE_API_KEY"
+  model: "qwen/qwen3.7-max:free"
+  cooldown-seconds: 240
+  min-confidence-to-alert: 0.78
+detection:
+  window-minutes: 25
+  min-hidden-veins-to-check: 6
+  vein-cluster-radius: 3.5
+  min-hidden-veins-per-100-stone: 2.5
+punishment:
+  auto-ban-enabled: true
+  ban-duration-hours: 24
+  min-confidence-to-ban: 0.90
+  ban-command: "tempban {player} 1d {reason}"
+  ban-reason: "X-Ray mining pattern detected (BloopMc Review)"
+  log-to-file: true
